@@ -1,0 +1,56 @@
+{
+  "settings": {
+    "city": "alexandria",
+    "hijriOffset": 0
+  },
+  "excuseActive": false,
+  "habits": [
+    {
+      "id": "h1",
+      "name": "قراءة"
+    },
+    {
+      "id": "h2",
+      "name": "المشي"
+    },
+    {
+      "id": "h3",
+      "name": "تعلم"
+    },
+    {
+      "id": "h4",
+      "name": "ترتيب"
+    }
+  ],
+  "goals": [],
+  "money": [],
+  "study": [],
+  "yearGoals": {
+    "q1": [],
+    "q2": [],
+    "q3": [],
+    "q4": []
+  },
+  "weekPlans": {},
+  "days": {
+    "2026-12-31": {
+      "prayers": {
+        "fajr": false,
+        "dhuhr": false,
+        "asr": false,
+        "maghrib": false,
+        "isha": false
+      },
+      "quran": {
+        "newText": "",
+        "newDone": false,
+        "reviewText": "",
+        "reviewDone": false
+      },
+      "tasks": [],
+      "habitsDone": {},
+      "water": 0,
+      "focusMinutes": 0
+    }
+  }
+}
